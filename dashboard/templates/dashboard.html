@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dashboard | HFX VPS MANAGER</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <main>
+        <header>
+            <h1>HFX VPS MANAGER</h1>
+            <p>VPS control panel</p>
+        </header>
+
+        <section>
+            <h2>Overview</h2>
+            <p id="account-status">Loading account...</p>
+        </section>
+
+        <section>
+            <h2>Your VPS instances</h2>
+            <p id="vps-list">VPS information will appear here.</p>
+        </section>
+
+        <button id="logout-button" type="button">Log out</button>
+        <p id="dashboard-message" role="status"></p>
+    </main>
+
+    <script src="/static/dashboard.js"></script>
+</body>
+</html>
