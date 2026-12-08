@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin | HFX VPS MANAGER</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <main>
+        <header>
+            <h1>HFX VPS MANAGER</h1>
+            <p>Admin panel</p>
+        </header>
+
+        <section>
+            <h2>Create user account</h2>
+
+            <form id="create-account-form">
+                <label for="username">Username</label>
+                <input
+                    id="username"
+                    name="username"
+                    type="text"
+                    minlength="3"
+                    maxlength="32"
+                    required
+                >
+
+                <label for="email">Email</label>
+                <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    maxlength="254"
+                    required
+                >
+
+                <label for="password">Temporary password</label>
+                <input
+                    id="password"
+                    name="password"
+                    type="password"
+                    minlength="8"
+                    maxlength="128"
+                    autocomplete="new-password"
+                    required
+                >
+
+                <button type="submit">Create account</button>
+            </form>
+
+            <p id="admin-message" role="status"></p>
+        </section>
+
+        <section>
+            <h2>Accounts</h2>
+            <button id="refresh-accounts" type="button">Refresh accounts</button>
+            <ul id="accounts-list">
+                <li>Account list will appear here.</li>
+            </ul>
+        </section>
+
+        <button id="logout-button" type="button">Log out</button>
+    </main>
+
+    <script src="/static/admin.js"></script>
+</body>
+</html>
