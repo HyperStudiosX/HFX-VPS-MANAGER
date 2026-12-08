@@ -69,3 +69,16 @@ def create_account(
             ),
         )
         return int(cursor.lastrowid)
+
+
+def update_account_password(account_id: int, password_hash: str) -> bool:
+    with get_connection() as connection:
+        cursor = connection.execute(
+            """
+            UPDATE dashboard_accounts
+            SET password_hash = ?
+            WHERE id = ?
+            """,
+            (password_hash, account_id),
+        )
+        return cursor.rowcount == 1
