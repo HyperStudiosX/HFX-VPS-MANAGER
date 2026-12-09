@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "id": "ubuntu-22.04",
+      "name": "Ubuntu 22.04 LTS",
+      "distribution": "ubuntu",
+      "release": "22.04",
+      "architecture": "amd64",
+      "remote": "ubuntu",
+      "image": "22.04",
+      "enabled": true
+    },
+    {
+      "id": "ubuntu-24.04",
+      "name": "Ubuntu 24.04 LTS",
+      "distribution": "ubuntu",
+      "release": "24.04",
+      "architecture": "amd64",
+      "remote": "ubuntu",
+      "image": "24.04",
+      "enabled": true
+    },
+    {
+      "id": "debian-12",
+      "name": "Debian 12",
+      "distribution": "debian",
+      "release": "12",
+      "architecture": "amd64",
+      "remote": "images",
+      "image": "debian/12",
+      "enabled": true
+    }
+  ]
+}
